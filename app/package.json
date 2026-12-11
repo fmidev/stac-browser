@@ -8,7 +8,6 @@
     "@emotion/styled": "^11.3.0",
     "@material-ui/core": "^4.11.4",
     "@material-ui/icons": "^4.11.2",
-    "@material-ui/lab": "^5.0.0-alpha.39",
     "@material-ui/pickers": "^3.3.10",
     "@reduxjs/toolkit": "^1.6.0",
     "@testing-library/jest-dom": "^5.11.4",
@@ -83,8 +82,8 @@
     "@types/react": "^17.0.11",
     "@types/react-router-dom": "^5.1.8",
     "@types/react-window": "^1.8.4",
-    "@typescript-eslint/eslint-plugin": "^4.28.2",
-    "@typescript-eslint/parser": "^4.28.2",
-    "eslint": "^10.16.0"
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "eslint": "^8.57.1"
   }
 }
